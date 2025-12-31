@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% set active_page = 'register' %}
+{% block content %}
+<div class="container result-box">
+    {% if error %}
+        <h1>{{ error }}</h1>
+    {% else %}
+        <h1>Appointment Receipt</h1>
+        <p><strong>Patient Name:</strong> {{ name }}</p>
+        <p><strong>Age:</strong> {{ age }}</p>
+        <p><strong>Disease / Problem:</strong> {{ disease }}</p>
+        <p><strong>Doctor:</strong> {{ doctor.name }}</p>
+        <p><strong>Room No:</strong> {{ doctor.room_no }}</p>
+        <p><strong>Appointment Date:</strong> {{ date }}</p>
+        <p><strong>Fee:</strong> ₹{{ fee }}</p>
+        <p><strong>Generated:</strong> {{ now }}</p>
+        
+        <div class="sign">Authorized Signature</div>
+        <button onclick="window.print()" class="main-btn">Print</button>
+    {% endif %}
+</div>
+{% endblock %}

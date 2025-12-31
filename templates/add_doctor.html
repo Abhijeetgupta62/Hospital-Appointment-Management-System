@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% set active_page = 'register' %}
+{% block content %}
+<div class="container">
+    <h1>Add Doctor</h1>
+    <form method="POST" action="{{ url_for('add_doctor') }}">
+        <label for="name">Doctor Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="specialty">Specialty / Disease:</label>
+        <input type="text" id="specialty" name="specialty" required>
+
+        <label for="room">Room Number:</label>
+        <input type="text" id="room" name="room" required>
+
+        <button type="submit" class="add-btn">Add Doctor</button>
+    </form>
+</div>
+{% endblock %}
+ 

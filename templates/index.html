@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% set active_page = 'register' %}
+{% block content %}
+<div class="container">
+    <h1>Patient Registration</h1>
+    <form action="{{ url_for('recommend') }}" method="POST">
+        <label>Patient Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Age:</label>
+        <input type="number" name="age" required>
+
+        <label>Disease / Problem:</label>
+        <input type="text" name="disease" placeholder="e.g. heart problem" required>
+        
+        <label>Appointment Date:</label>
+        <input type="date" name="date" required>
+ 
+        <div class="button-row">
+            <button type="submit" class="main-btn">Get Doctor</button>
+            <a href="{{ url_for('add_doctor') }}" class="main-btn">Add Doctor</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

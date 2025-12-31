@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% set active_page = 'home' %}
+{% block content %}
+<div class="home-container">
+    <h1>WELCOME TO LIFECARE HOSPITAL</h1>
+    <p>"CLICK.CONNECT.CARE"</p>
+    <p> 🏥YOUR HEALTH, OUR PRIORITY🏥</p>
+    <a href="{{ url_for('index') }}" class="main-btn">Register as Patient</a>
+</div>
+{% endblock %}
